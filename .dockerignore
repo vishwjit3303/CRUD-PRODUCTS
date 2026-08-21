@@ -1,0 +1,12 @@
+**/bin
+**/obj
+**/.vs
+**/node_modules
+**/.git
+**/Migrations
+*.md
+*.sln
+*.slnx
+docker-compose*.yml
+.dockerignore
+tests/

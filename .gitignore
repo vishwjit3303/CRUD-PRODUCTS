@@ -1,0 +1,25 @@
+## Ignore Visual Studio / .NET build artifacts
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Tt]est[Rr]esults/
+*.user
+*.userosscache
+*.sln.docstates
+
+## User-specific files
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userprefs
+*.launch
+*.DotSettings.user
+
+## OS created files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
